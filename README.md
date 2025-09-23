@@ -5,7 +5,7 @@
 
 ### 微 信：trampjwl
 
-### qq群：585667336
+### qq群：798099786
 
 
 ### 教 程：[Cesium 2025中文教程](https://jiawanlong.github.io/Cesium-Examples/)
