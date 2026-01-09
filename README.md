@@ -8,7 +8,7 @@
 ### qq群：798099786
 
 
-### 教 程：[Cesium 2025中文教程](https://jiawanlong.github.io/Cesium-Examples/)
+### 教 程：[Cesium 2026中文教程](https://jiawanlong.github.io/Cesium-Examples/)
 
 
 ### 主 页：[Cesium社区](https://jiawanlong.github.io/)
