@@ -3,7 +3,7 @@
 <h4 align="center" >一 个 来 自 武 汉 的  GISer  </h4>
 
 
-### 微 信：trampjwl
+### 微 信：trampjwl （需要进微信群，请加我好友）
 
 ### qq群：798099786
 
