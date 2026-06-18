@@ -4,14 +4,18 @@
 
 
 # 微 信：trampjwl 
-# 需要进微信交流群，请加我好友
+
 # qq群：798099786
 
 
-### 教 程：[Cesium 2026中文教程](https://jiawanlong.github.io/Cesium-Examples/)
+## 教 程：[Cesium 2026中文教程](https://jiawanlong.github.io/Cesium-Examples/)
 
 
-### 主 页：[Cesium社区](https://jiawanlong.github.io/)
+## 主 页：[Cesium社区](https://jiawanlong.github.io/)
+
+
+<img height="200em" src="https://jiawanlong.github.io/gis.jpg">
+
 
 
 <img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jiawanlong&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
